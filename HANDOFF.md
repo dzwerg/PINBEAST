@@ -42,3 +42,9 @@ git push origin "$site:refs/heads/gh-pages"
 ## Portierung
 
 Für Linux, Windows und macOS den DSP mit einem C++17-Compiler auf Basis von Clang oder GCC bauen. Für MSVC die drei Compiler-Intrinsics durch entsprechende cmath-Funktionen ersetzen. Für VST3, AU und AUv3 je Plugin-Instanz einen eigenen Voice-Zustand statt des globalen Web-Adapters verwenden. Hostblöcke aufteilen, Automation an Ereignisgrenzen anwenden, Parameter-IDs stabil halten und Audioausgabe in das Hostformat kopieren. Für MPC, Move und OP-1 Field zuerst verfügbare SDKs, Ausführungsrechte, Speicher und Controller prüfen. Diese Hardwareziele und Plugin-Formate sind keine ausgelieferten Builds. Das Federhallmodell nutzt zwei bedämpfte dispersive Verzögerungsleitungen. Es ist keine vermessene VCS3-Schaltungsnachbildung.
+
+## Fit-to-Screen
+
+Die Frontplatte nutzt dynamische Viewport-Einheiten. Die Matrix berechnet ihre Zellkante aus der kleineren verfügbaren Containerdimension nach Abzug der Beschriftungen. Auf breiten Displays stehen die Regler in zwei Gruppen nebeneinander, bei einem Seitenverhältnis bis 3:2 in sechs Reihen. Die Spielhilfe öffnet sich als Dialog. Vollbild benötigt Browserunterstützung und eine Benutzeraktion.
+
+Bei laufendem Webserver mit python3 tests/layout.py http://localhost:8173 prüfen. SCREENSHOTS legt das Ausgabeverzeichnis fest.

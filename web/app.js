@@ -51,6 +51,7 @@ function group(title, ids, hue) {
   const box = document.createElement("article");
   box.innerHTML = "<h2>" + title + "</h2>";
   box.style.setProperty("--cap", hue);
+  box.style.setProperty("--controls", ids.length);
   for (const i of ids) {
     const [name, a, b, k] = specs[i];
     const el = (knobs[i] = document.createElement("div"));
@@ -390,3 +391,28 @@ on("midi", async () => {
 });
 keyboard();
 restore();
+
+on("help", () => $("guide").showModal());
+const root = document.documentElement;
+function updateFullscreen() {
+  const active = !!(
+    document.fullscreenElement || document.webkitFullscreenElement
+  );
+  $("full").setAttribute("aria-pressed", String(active));
+  $("full").textContent = active ? "Zurück" : "Vollbild";
+}
+for (const event of ["fullscreenchange", "webkitfullscreenchange"])
+  document.addEventListener(event, updateFullscreen);
+on("full", async () => {
+  try {
+    if (document.fullscreenElement || document.webkitFullscreenElement)
+      await (document.exitFullscreen || document.webkitExitFullscreen).call(
+        document,
+      );
+    else
+      await (root.requestFullscreen || root.webkitRequestFullscreen).call(root);
+    updateFullscreen();
+  } catch {
+    status("Vollbild nicht verfügbar");
+  }
+});

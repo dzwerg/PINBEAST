@@ -30,3 +30,22 @@ Der Cloud-Proxy wurde vom Test-Chromium zunächst mit ERR_CERT_AUTHORITY_INVALID
 ## Offene Geräteprüfungen
 
 Keine physischen MIDI-Controller, Touchgeräte oder Audiomonitore standen für einen Praxistest zur Verfügung. Safari, Firefox, reale Ausgangslatenz, Langzeitaufnahmen und subjektiver Klang wurden nicht geprüft. Die Anleitung zur Wiederholung steht in HANDOFF.md.
+
+## Layout-Update · Fit-to-Screen
+
+tests/layout.py prüft in Chromium Fenstermaße, die Trefferflächen der Bedienelemente, Textüberlauf und jede der 256 Zellproportionen. Die Screenshots wurden visuell kontrolliert. Für alle folgenden Querformate waren beide Scrollrichtungen überflüssig. Die Größen sind auf CSS-Pixel gerundet.
+
+| Fenster | Zellkante |
+| --- | ---: |
+| 1280 × 720 | 24 |
+| 1366 × 768 | 26 |
+| 1920 × 1080 | 36 |
+| 1920 × 1200 | 40 |
+| 2560 × 1440 | 48 |
+| 1024 × 768 | 25 |
+| 1180 × 820 | 27 |
+| 1366 × 1024 | 34 |
+| 1280 × 600 | 18 |
+| 844 × 390 und 667 × 375 | 12 |
+
+Alle 37 Regler, 25 Tasten, Pins und übrigen Bedienelemente waren im Querformat am Mittelpunkt erreichbar. Vollbild ein/aus, Spielhilfe und Setzen des letzten Pins bestanden. Der Funktionstest tests/browser.py bestand weiterhin. Die iPad-Größen sind simulierte Viewports, keine Safari-Hardwaretests. Sehr kleine Querformate ergeben entsprechend kleine Touchziele. Bei 390 × 844 greift das scrollbare Hochformat mit 29-Pixel-Zellen.

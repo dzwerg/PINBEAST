@@ -15,7 +15,7 @@ Monophoner Modularsynthesizer mit einer vom VCS3 inspirierten Frontplatte. Die K
 
 ### Patchen
 
-Zeilen sind Quellen, Spalten Ziele. Farbe wählen und Buchse antippen. Die gleiche Farbe entfernt den Pin. Auf schmalen Displays das Steckfeld horizontal verschieben.
+Zeilen sind Quellen, Spalten Ziele. Farbe wählen und Buchse antippen. Die gleiche Farbe entfernt den Pin. Im Querformat passt sich das gesamte Instrument an Fensterhöhe und -breite an. Vollbild blendet bei unterstützten Browsern die Browserleisten aus. Im Smartphone-Hochformat bleiben die Tasten am unteren Rand erreichbar. Die Module sind untereinander angeordnet, das Steckfeld lässt sich seitlich verschieben.
 
 | Pin | Widerstand | relativer Leitwert |
 | --- | --- | --- |
