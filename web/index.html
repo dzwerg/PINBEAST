@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><link rel="icon" href="data:," /><title>
+    PINBEAST WEB – DATENZWERGS EDELSCHROTT
+  </title>
+  <link rel="stylesheet" href="style.css" />
+  <main>
+    <header>
+      <div class="brand">
+        <strong>PINBEAST</strong> WEB
+        <small>DATENZWERGS EDELSCHROTT &nbsp; / &nbsp; v1.0.0</small>
+      </div>
+      <div class="tools">
+        <button id="power">● Audio an</button><button id="midi">MIDI</button
+        ><button id="learn">Learn</button><button id="record">● WAV</button
+        ><button id="panic">Panic</button>
+      </div>
+    </header>
+    <nav>
+      <select id="bank"></select
+      ><button id="save">Speichern</button><button id="reset">Werk</button
+      ><button id="load">Import</button
+      ><input type="file" id="file" accept=".json" hidden /><button id="dump">
+        Export</button
+      ><button id="sound">⚄ Klang</button><button id="patch">⚄ Matrix</button
+      ><output id="status">Bereit</output>
+    </nav>
+    <section>
+      <div id="rack"></div>
+      <aside>
+        <h2>Pin Matrix <span>16 × 16</span></h2>
+        <div id="colors"></div>
+        <div class="scroll"><div id="board"></div></div>
+        <footer>
+          <span id="route">Quelle → Ziel</span><button id="wipe">Leeren</button>
+        </footer>
+      </aside>
+    </section>
+    <div class="play">
+      <div class="oct">
+        <button id="up">Oct +</button><b id="octave"></b
+        ><button id="down">Oct −</button>
+      </div>
+      <div id="keys"></div>
+    </div>
+    <details>
+      <summary>Spielhilfe</summary>
+      Audio einschalten und mit den Tasten A W S E D F T G Z H U J K oder per
+      Touch spielen. Regler vertikal ziehen, mit Umschalt fein einstellen.
+      Doppelklick setzt den Regler zurück. Pinfarbe wählen und Buchse antippen,
+      gleiche Farbe entfernt den Pin. X steuert im ersten Klang den Filter, Y
+      die Tonhöhe. Learn aktivieren, Regler wählen und MIDI-CC senden. WAV
+      erneut drücken zum Speichern. Werk lädt den Originalklang, Speichern
+      überschreibt den lokalen Platz.
+    </details>
+  </main>
+  <script type="module" src="app.js"></script>
+</html>
