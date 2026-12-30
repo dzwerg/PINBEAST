@@ -17,6 +17,8 @@
         <button id="power">● Audio an</button><button id="midi">MIDI</button
         ><button id="learn">Learn</button><button id="record">● WAV</button
         ><button id="panic">Panic</button>
+        <button id="help">Spielhilfe</button>
+        <button id="full" aria-pressed="false">Vollbild</button>
       </div>
     </header>
     <nav>
@@ -31,8 +33,10 @@
     <section>
       <div id="rack"></div>
       <aside>
-        <h2>Pin Matrix <span>16 × 16</span></h2>
-        <div id="colors"></div>
+        <div class="matrix-head">
+          <h2>Pin Matrix</h2>
+          <div id="colors"></div>
+        </div>
         <div class="scroll"><div id="board"></div></div>
         <footer>
           <span id="route">Quelle → Ziel</span><button id="wipe">Leeren</button>
@@ -46,8 +50,9 @@
       </div>
       <div id="keys"></div>
     </div>
-    <details>
-      <summary>Spielhilfe</summary>
+    <dialog id="guide">
+      <form method="dialog"><button>Schließen</button></form>
+      <h3>Spielhilfe</h3>
       Audio einschalten und mit den Tasten A W S E D F T G Z H U J K oder per
       Touch spielen. Regler vertikal ziehen, mit Umschalt fein einstellen.
       Doppelklick setzt den Regler zurück. Pinfarbe wählen und Buchse antippen,
@@ -55,7 +60,7 @@
       die Tonhöhe. Learn aktivieren, Regler wählen und MIDI-CC senden. WAV
       erneut drücken zum Speichern. Werk lädt den Originalklang, Speichern
       überschreibt den lokalen Platz.
-    </details>
+    </dialog>
   </main>
   <script type="module" src="app.js"></script>
 </html>
